@@ -1,0 +1,5 @@
+{
+  "name": "Game Genie",
+  "description": "An application that generates a playable HTML/JS/CSS game based on a user's idea using the Gemini API.",
+  "requestFramePermissions": []
+}
